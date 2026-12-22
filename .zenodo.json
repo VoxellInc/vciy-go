@@ -1,0 +1,70 @@
+{
+  "title": "vciy-go: Zero-Dependency Go Client and OpenVEX / CISA KEV Verification SDK for VCIY",
+  "upload_type": "software",
+  "license": "apache-2.0",
+  "version": "0.3.0",
+  "publication_date": "2026-12-22",
+  "description": "Zero-dependency Go client library and OpenVEX v0.2.0 / CISA Known Exploited Vulnerabilities (KEV) verification SDK for vciy (https://vciy.com), supporting Streamable HTTP MCP and REST v1 triage with unknown-beats-a-false-clear semantics.",
+  "creators": [
+    {
+      "name": "Corners, Jonathan",
+      "affiliation": "Voxell, Inc."
+    }
+  ],
+  "keywords": [
+    "Go",
+    "CVE",
+    "CISA KEV",
+    "OpenVEX",
+    "CycloneDX",
+    "Vulnerability Decision Record",
+    "Model Context Protocol"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/VoxellInc/vciy-go",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://vciy.com",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://vciy.com/mcp",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://vciy.com/kev",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://vciy.com/vex",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://vciy.com/vdr",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://vciy.com/scoreboard",
+      "relation": "isReferencedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://voxell.ai/retrieval/",
+      "relation": "isReferencedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://voxell.ai/mcp/",
+      "relation": "isReferencedBy",
+      "scheme": "url"
+    }
+  ]
+}
